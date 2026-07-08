@@ -1,0 +1,50 @@
+/* ============================================================
+   FIVA · Estilos de la web pública y la página de login
+   ------------------------------------------------------------
+   Cargado por `web_include_css` (ver hooks.py) en todas las
+   páginas del sitio web, incluida /login.
+   Editar este archivo y guardar; refrescar el navegador
+   (puede requerir `bench build --app fiva` para producción).
+   ============================================================ */
+
+:root {
+  --fiva-primary: #1E3A8A;   /* Azul corporativo */
+  --fiva-primary-dark: #16306e;
+  --fiva-accent:  #0EA5A4;   /* Verde / teal de acento */
+}
+
+/* ---------- Página de login (sección .for-login) ---------- */
+
+/* Logo de la cabecera del formulario de acceso */
+.for-login .app-logo,
+.page-card-head .app-logo {
+  max-height: 96px;
+  width: auto;
+  margin-bottom: 0.75rem;
+}
+
+/* Tarjeta del formulario con acento de marca */
+.for-login .login-content.page-card {
+  border-top: 4px solid var(--fiva-accent);
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(30, 58, 138, 0.18);
+}
+
+/* Panel contenedor del login con fondo de marca suave */
+.for-login {
+  padding: 2.5rem 1rem;
+  border-radius: 18px;
+  background: linear-gradient(160deg, #ffffff 0%, #f1f7f7 100%);
+}
+
+/* Botón de acceso con el color corporativo */
+.for-login .btn-primary,
+.for-login .btn-login {
+  background-color: var(--fiva-primary);
+  border-color: var(--fiva-primary);
+}
+.for-login .btn-primary:hover,
+.for-login .btn-login:hover {
+  background-color: var(--fiva-primary-dark);
+  border-color: var(--fiva-primary-dark);
+}

@@ -1,0 +1,29 @@
+# ==== Python / cache ====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ==== Frontend / build ====
+node_modules/
+.npm/
+
+# ==== Editores / SO ====
+.DS_Store
+*.swp
+tags
+.idea/
+.vscode/
+.venv/
+venv/
+*.log
+
+# ==== Marcadores internos de Frappe ====
+fiva/fiva/.frappe
+
+# ==== SECRETOS: nunca subir .env reales (solo *.env.example) ====
+*.env
+!*.env.example

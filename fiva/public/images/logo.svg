@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="48" viewBox="0 0 168 48" fill="none" role="img" aria-label="FIVA">
+  <defs>
+    <linearGradient id="fiva-grad" x1="2" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0EA5A4"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="40" height="40" rx="11" fill="url(#fiva-grad)"/>
+  <text x="22" y="33" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle">F</text>
+  <text x="52" y="33" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="26" font-weight="800" fill="#1E3A8A" letter-spacing="1">FIVA</text>
+</svg>
